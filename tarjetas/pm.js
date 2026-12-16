@@ -1,8 +1,8 @@
 // archivo del pm, edita tus datos aca sin tocar el resto
 window.TARJETAS.push({
-  nombre: "Nombre del PM",
-  rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
+  nombre: "Yasmin Ortega",
+  rol: "PM · Coordinación y desarrollo",
+  descripcion: "Como PM me encargo de la organización y coordinación del equipo, además de colaborar en el desarrollo del proyecto.",
   avatar: "🧭",
   esPM: true
 });
