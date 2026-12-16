@@ -9,6 +9,7 @@ Breve descripción del equipo y del proyecto integrador que están desarrollando
 - `tarjetas/integrante-3.js` → **Nombre Integrante 3**
 - `tarjetas/integrante-4.js` → **Qusisami Meza**
 - `tarjetas/integrante-5.js` → **Nombre Integrante 5**
+- `tarjetas/integrante-6.js` → **Ezequiel Roselló**
 
 ## Cómo ver la página
 Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
