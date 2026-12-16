@@ -3,15 +3,15 @@
 Breve descripción del equipo y del proyecto integrador que están desarrollando.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
-- `tarjetas/pm.js` → **Nombre del PM**
-- `tarjetas/pm-2.js` → **Agustin Moreno**
-- `tarjetas/integrante-1.js` → **Felipe Lamothe**
-- `tarjetas/integrante-2.js` → **Nombre Integrante 2**
-- `tarjetas/integrante-3.js` → **Danica More**
-- `tarjetas/integrante-4.js` → **Qusisami Meza**
-- `tarjetas/integrante-5.js` → **Axel Ceballes**
-- `tarjetas/integrante-6.js` → **Ezequiel Roselló**
-- `tarjetas/integrante-7.js` → **Jazmín Gonçalves**
+- `tarjetas/Yasmin-Ortega.js` → **Yasmin Abigail Ortega Flores**
+- `tarjetas/Agustin-Moreno.js` → **Agustin Moreno**
+- `tarjetas/Felipe-Lamothe.js` → **Felipe Lamothe**
+- `tarjetas/Estefania-Orrego.js` → **Estefanía Orrego**
+- `tarjetas/Danica-More.js` → **Danica More**
+- `tarjetas/Qusisami-Meza.js` → **Qusisami Meza**
+- `tarjetas/Axel-Ceballes.js` → **Axel Ceballes**
+- `tarjetas/Ezequiel-Rosello.js` → **Ezequiel Roselló**
+- `tarjetas/Jazmin-Goncalves.js` → **Jazmín Gonçalves**
 
 
 ## Cómo ver la página
