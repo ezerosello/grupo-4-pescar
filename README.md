@@ -8,7 +8,7 @@ Breve descripción del equipo y del proyecto integrador que están desarrollando
 - `tarjetas/integrante-2.js` → **Nombre Integrante 2**
 - `tarjetas/integrante-3.js` → **Danica More**
 - `tarjetas/integrante-4.js` → **Qusisami Meza**
-- `tarjetas/integrante-5.js` → **Nombre Integrante 5**
+- `tarjetas/integrante-5.js` → **Axel Ceballes**
 - `tarjetas/integrante-6.js` → **Ezequiel Roselló**
 - `tarjetas/integrante-7.js` → **Jazmín Gonçalves**
 
